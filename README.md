@@ -1,0 +1,7 @@
+- PDF/TXT FNOL parsing
+- Automated field extraction
+- Missing field validation
+- Intelligent claim routing
+- Explainable decision engine
+- JSON response generation
+- Streamlit-based UI

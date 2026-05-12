@@ -1,0 +1,21 @@
+Policy Number: POL999999
+Policyholder Name: Alice
+
+Date: 11/05/2026
+Time: 2:00 PM
+Location: Bangalore
+
+Description:
+This looks like a staged accident and possible fraud.
+
+Claimant: Alice
+Contact Details: 9999999999
+
+Asset Type: Bike
+Asset ID: BIKE101
+Estimated Damage: 50000
+
+Claim Type: Vehicle
+
+Attachments: bike.jpg
+Initial Estimate: 55000

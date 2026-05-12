@@ -1,0 +1,5 @@
+pdfplumber
+spacy
+streamlit
+pymupdf
+pdfminer.six

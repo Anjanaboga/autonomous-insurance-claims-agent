@@ -1,0 +1,21 @@
+Policy Number: POL55555
+Policyholder Name: David
+
+Date: 12/05/2026
+Time: 5:00 PM
+Location: Gurgaon
+
+Description:
+Customer injured during road accident.
+
+Claimant: David
+Contact Details: 8888888888
+
+Asset Type: Car
+Asset ID: CAR777
+Estimated Damage: 30000
+
+Claim Type: Injury
+
+Attachments: injury.pdf
+Initial Estimate: 35000

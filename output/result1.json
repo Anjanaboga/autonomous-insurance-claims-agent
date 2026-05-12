@@ -1,0 +1,10 @@
+{
+    "extractedFields": {
+        "policy_number": "POL123456",
+        "policyholder_name": "John Smith",
+        "estimated_damage": "18000"
+    },
+    "missingFields": [],
+    "recommendedRoute": "Fast-track",
+    "reasoning": "Estimated damage is below ₹25,000"
+}

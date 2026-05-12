@@ -1,0 +1,23 @@
+Policy Number: POL123456
+Policyholder Name: John Smith
+Effective Dates: 01/01/2025 - 01/01/2026
+
+Date: 10/05/2026
+Time: 3:30 PM
+Location: Hyderabad
+
+Description:
+Minor car accident at traffic signal.
+
+Claimant: John Smith
+Third Parties: None
+Contact Details: 9876543210
+
+Asset Type: Car
+Asset ID: CAR9981
+Estimated Damage: 18000
+
+Claim Type: Vehicle
+
+Attachments: image1.jpg
+Initial Estimate: 20000
